@@ -57,6 +57,7 @@ Beyond academia, I enjoy building AI-powered applications, workflow automation t
 
 | Project | Description | Tech Stack |
 |----------|-------------|------------|
+| [**Quantum Mechanics with Python**](https://github.com/wandszera/mecanica-quantica-python) | Open course in Portuguese: 25 Jupyter-notebook lessons, from the Schrödinger equation to quantum information, plus a 7-lesson package from the variational principle to DFT (Hartree, Hartree-Fock, Kohn-Sham, LDA). Every result is checked against exact solutions, and CI runs all notebooks from scratch. | Python • NumPy • SciPy • Jupyter |
 | [**Temporal RAG for CRM**](https://github.com/wandszera/temporal_RAG) | Learning project on time-aware retrieval: bitemporal storage over a synthetic CRM timeline, LangGraph agent, retrieval ablation, strict evaluation and PII redaction. | Python • LangGraph • PostgreSQL/pgvector • FastAPI |
 | [**MLFF Data Curation**](https://github.com/wandszera/mlff-data-curation) | Data-quality tool for machine-learned force fields: multicriteria redundancy filtering (SOAP + energy + force), greedy selection and FPS, with a reproducible benchmark against random subsets. | Python • dscribe • ASE • scikit-learn |
 | [**Cut SaaS**](https://github.com/wandszera/cut-saas) | AI-powered video clipping platform combining heuristic scoring with LLM-as-judge (OpenAI / Ollama) for automatic highlight generation. | Python • FastAPI • Whisper • LLMs |
@@ -79,6 +80,7 @@ Beyond academia, I enjoy building AI-powered applications, workflow automation t
 - High Performance Computing (HPC)
 - Computer Vision
 - Workflow Automation
+- Physics Education & Science Communication
 
 ---
 
